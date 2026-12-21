@@ -1,7 +1,5 @@
 ![jensen — infrastructure as code](./jensen.png)
 
-<p align="center">一个喜欢Ai和Science的普通人。</p>
-
 ### Selected projects
 
 **[PG-tracker](https://github.com/Jensenyjc/PG-tracker)** · TypeScript  
